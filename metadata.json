@@ -1,0 +1,6 @@
+{
+  "name": "WebView Kiosk",
+  "description": "A secure full screen WebView kiosk application with auto boot launch and camera support for QR scanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
